@@ -61,7 +61,7 @@ behind a server-side proxy, so no API key ships in the app. Remaining work is re
   env var. Responses use structured outputs. The function enforces a per-IP hourly rate limit
   (with a separate bucket for chat), payload size caps, and a global hourly spend budget.
 - **Security posture.** Row-level security is deny-by-default on every table. The public tables
-  are `SELECT`-only. RPCs are parameterized and pin `search_path`. The anonymous device backup is
+  are `SELECT`-only. RPCs are parameterized & pin `search_path`. The anonymous device backup is
   reachable only through the `sync` function. See [SECURITY.md](SECURITY.md).
 - **Typed service seams.** `ResourceService`, `AiService`, `RatingsService`, and the
   saved/profile/sync services are interfaces with Supabase-backed implementations, so screens
